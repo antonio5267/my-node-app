@@ -1,0 +1,34 @@
+[
+  {
+    "name": "file1.txt",
+    "size": 16
+  },
+  {
+    "name": "file2.js",
+    "size": 21
+  },
+  {
+    "name": "file3.json",
+    "size": 16
+  },
+  {
+    "name": "file4.jpg",
+    "size": 15
+  },
+  {
+    "name": "file5.png",
+    "size": 15
+  },
+  {
+    "name": "sub1/subfile1.txt",
+    "size": 18
+  },
+  {
+    "name": "sub2/subfile2.js",
+    "size": 21
+  },
+  {
+    "name": "sub3/subfile3.json",
+    "size": 10
+  }
+]

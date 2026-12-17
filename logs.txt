@@ -1,0 +1,16 @@
+[2026-11-26T19:50:59.416Z] server:started: {"port":3000}
+[2026-11-26T19:52:12.591Z] server:started: {"port":3000}
+[2026-11-26T19:52:15.116Z] request:received: {"url":"/order/42","method":"GET"}
+[2026-11-26T19:52:15.179Z] request:received: {"url":"/favicon.ico","method":"GET"}
+[2026-11-26T19:52:15.337Z] request:received: {"url":"/order/42","method":"GET"}
+[2026-11-26T19:52:15.378Z] request:received: {"url":"/favicon.ico","method":"GET"}
+[2026-12-05T05:15:48.266Z] server:started: {"port":3000}
+[2026-12-05T05:16:29.696Z] server:started: {"port":3000}
+[2026-12-05T05:16:33.138Z] request:received: {"url":"/order/42","method":"GET"}
+[2026-12-05T05:16:33.260Z] request:received: {"url":"/favicon.ico","method":"GET"}
+[2026-12-05T05:16:34.148Z] request:received: {"url":"/order/42","method":"GET"}
+[2026-12-05T05:16:34.221Z] request:received: {"url":"/favicon.ico","method":"GET"}
+[2026-12-05T05:16:34.304Z] request:received: {"url":"/order/42","method":"GET"}
+[2026-12-05T05:16:34.351Z] request:received: {"url":"/favicon.ico","method":"GET"}
+[2026-12-05T05:16:34.527Z] request:received: {"url":"/order/42","method":"GET"}
+[2026-12-05T05:16:34.600Z] request:received: {"url":"/favicon.ico","method":"GET"}
